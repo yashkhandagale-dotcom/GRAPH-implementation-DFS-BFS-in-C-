@@ -1,0 +1,14 @@
+C:\Users\Yash\Desktop\CSHARPpractice\bin\Debug\net9.0\CSHARPpractice.exe
+C:\Users\Yash\Desktop\CSHARPpractice\bin\Debug\net9.0\CSHARPpractice.deps.json
+C:\Users\Yash\Desktop\CSHARPpractice\bin\Debug\net9.0\CSHARPpractice.runtimeconfig.json
+C:\Users\Yash\Desktop\CSHARPpractice\bin\Debug\net9.0\CSHARPpractice.dll
+C:\Users\Yash\Desktop\CSHARPpractice\bin\Debug\net9.0\CSHARPpractice.pdb
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\CSHARPpractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\CSHARPpractice.AssemblyInfoInputs.cache
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\CSHARPpractice.AssemblyInfo.cs
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\CSHARPpractice.csproj.CoreCompileInputs.cache
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\CSHARPpractice.dll
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\refint\CSHARPpractice.dll
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\CSHARPpractice.pdb
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\CSHARPpractice.genruntimeconfig.cache
+C:\Users\Yash\Desktop\CSHARPpractice\obj\Debug\net9.0\ref\CSHARPpractice.dll
